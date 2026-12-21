@@ -1,73 +1,73 @@
 {
-  "generatedAt": "2026-12-20T14:56:28.673Z",
-  "generatedAtBRT": "20/12/2026, 11:56:28",
-  "todayBRT": "2026-12-20",
+  "generatedAt": "2026-12-21T18:20:08.222Z",
+  "generatedAtBRT": "21/12/2026, 15:20:08",
+  "todayBRT": "2026-12-21",
   "windows": {
     "7": {
-      "created": 903,
-      "lost": 1508,
-      "lost462": 1252,
-      "csScored": 1311,
-      "csApproved": 29,
-      "csReproved": 1282,
-      "csRate": 2.2,
-      "autoTotal": 2134,
+      "created": 809,
+      "lost": 1435,
+      "lost462": 1180,
+      "csScored": 1236,
+      "csApproved": 23,
+      "csReproved": 1213,
+      "csRate": 1.9,
+      "autoTotal": 2048,
       "infra": 0,
       "semrushCalls": 0,
       "semrushUnits": 0,
       "semrushCache": 0,
-      "opecCalls": 2701,
-      "opecCredits": 223,
-      "opecCost": 22.64
+      "opecCalls": 2628,
+      "opecCredits": 200,
+      "opecCost": 20.89
     },
     "15": {
-      "created": 1391,
-      "lost": 2361,
-      "lost462": 1817,
-      "csScored": 1919,
-      "csApproved": 59,
-      "csReproved": 1860,
-      "csRate": 3.1,
-      "autoTotal": 3118,
+      "created": 1401,
+      "lost": 2362,
+      "lost462": 1824,
+      "csScored": 1924,
+      "csApproved": 56,
+      "csReproved": 1868,
+      "csRate": 2.9,
+      "autoTotal": 3135,
       "infra": 0,
       "semrushCalls": 0,
       "semrushUnits": 0,
       "semrushCache": 0,
-      "opecCalls": 3440,
-      "opecCredits": 282,
-      "opecCost": 29.48
+      "opecCalls": 3416,
+      "opecCredits": 277,
+      "opecCost": 29.23
     },
     "30": {
-      "created": 3088,
-      "lost": 4860,
-      "lost462": 4061,
-      "csScored": 4093,
-      "csApproved": 177,
-      "csReproved": 3916,
-      "csRate": 4.3,
-      "autoTotal": 6775,
+      "created": 3011,
+      "lost": 4809,
+      "lost462": 4011,
+      "csScored": 4017,
+      "csApproved": 169,
+      "csReproved": 3848,
+      "csRate": 4.2,
+      "autoTotal": 6737,
       "infra": 1,
       "semrushCalls": 0,
       "semrushUnits": 0,
       "semrushCache": 0,
-      "opecCalls": 5356,
-      "opecCredits": 350,
-      "opecCost": 35.47
+      "opecCalls": 5273,
+      "opecCredits": 349,
+      "opecCost": 35.62
     },
     "hoje": {
-      "created": 20,
-      "lost": 35,
+      "created": 16,
+      "lost": 36,
       "lost462": 30,
-      "csScored": 31,
+      "csScored": 30,
       "csApproved": 0,
-      "csReproved": 31,
+      "csReproved": 30,
       "csRate": 0,
-      "autoTotal": 49,
+      "autoTotal": 79,
       "infra": 0,
       "semrushCalls": 0,
       "semrushUnits": 0,
       "semrushCache": 0,
-      "opecCalls": 0,
+      "opecCalls": 10,
       "opecCredits": 0,
       "opecCost": 0
     }
@@ -76,91 +76,91 @@
     {
       "key": "lost_weak_pure_brand",
       "label": "Marca fraca",
-      "d7": 833,
-      "d15": 1197,
-      "d30": 2555,
+      "d7": 791,
+      "d15": 1212,
+      "d30": 2518,
       "hoje": 24,
-      "share": 37.7,
-      "ratePerDay7": 119,
-      "ratePerDay30": 85.2,
+      "share": 37.4,
+      "ratePerDay7": 113,
+      "ratePerDay30": 83.9,
       "recoverable": true,
       "tecnico": false
     },
     {
       "key": "cs_reviewed_cycle_pending",
       "label": "cs_reviewed_cycle_pending",
-      "d7": 432,
-      "d15": 573,
-      "d30": 1353,
-      "hoje": 3,
-      "share": 20,
-      "ratePerDay7": 61.7,
-      "ratePerDay30": 45.1,
+      "d7": 399,
+      "d15": 568,
+      "d30": 1357,
+      "hoje": 5,
+      "share": 20.1,
+      "ratePerDay7": 57,
+      "ratePerDay30": 45.2,
       "recoverable": false,
       "tecnico": false
     },
     {
       "key": "lost_no_coverage",
       "label": "lost_no_coverage",
-      "d7": 250,
-      "d15": 369,
-      "d30": 972,
-      "hoje": 2,
-      "share": 14.3,
-      "ratePerDay7": 35.7,
-      "ratePerDay30": 32.4,
+      "d7": 229,
+      "d15": 366,
+      "d30": 978,
+      "hoje": 4,
+      "share": 14.5,
+      "ratePerDay7": 32.7,
+      "ratePerDay30": 32.6,
       "recoverable": false,
       "tecnico": false
     },
     {
       "key": "lost_cs_low",
       "label": "Company Score baixo",
-      "d7": 178,
-      "d15": 247,
-      "d30": 514,
-      "hoje": 4,
-      "share": 7.6,
-      "ratePerDay7": 25.4,
-      "ratePerDay30": 17.1,
+      "d7": 177,
+      "d15": 243,
+      "d30": 497,
+      "hoje": 2,
+      "share": 7.4,
+      "ratePerDay7": 25.3,
+      "ratePerDay30": 16.6,
       "recoverable": true,
       "tecnico": false
     },
     {
       "key": "lost_product_no_opportunity",
       "label": "lost_product_no_opportunity",
-      "d7": 120,
-      "d15": 251,
-      "d30": 328,
+      "d7": 124,
+      "d15": 247,
+      "d30": 326,
       "hoje": 5,
       "share": 4.8,
-      "ratePerDay7": 17.1,
+      "ratePerDay7": 17.7,
       "ratePerDay30": 10.9,
-      "recoverable": false,
-      "tecnico": false
-    },
-    {
-      "key": "lost_garimpo_no_contacts",
-      "label": "lost_garimpo_no_contacts",
-      "d7": 111,
-      "d15": 137,
-      "d30": 207,
-      "hoje": 0,
-      "share": 3.1,
-      "ratePerDay7": 15.9,
-      "ratePerDay30": 6.9,
       "recoverable": false,
       "tecnico": false
     },
     {
       "key": "gd_waiting_api",
       "label": "gd_waiting_api",
-      "d7": 23,
-      "d15": 43,
-      "d30": 201,
-      "hoje": 7,
-      "share": 3,
-      "ratePerDay7": 3.3,
-      "ratePerDay30": 6.7,
+      "d7": 48,
+      "d15": 68,
+      "d30": 223,
+      "hoje": 31,
+      "share": 3.3,
+      "ratePerDay7": 6.9,
+      "ratePerDay30": 7.4,
+      "recoverable": false,
+      "tecnico": false
+    },
+    {
+      "key": "lost_garimpo_no_contacts",
+      "label": "lost_garimpo_no_contacts",
+      "d7": 110,
+      "d15": 139,
+      "d30": 209,
+      "hoje": 1,
+      "share": 3.1,
+      "ratePerDay7": 15.7,
+      "ratePerDay30": 7,
       "recoverable": false,
       "tecnico": false
     },
@@ -168,24 +168,24 @@
       "key": "garimpo_insufficient_data",
       "label": "garimpo_insufficient_data",
       "d7": 30,
-      "d15": 52,
-      "d30": 160,
+      "d15": 51,
+      "d30": 151,
       "hoje": 0,
-      "share": 2.4,
+      "share": 2.2,
       "ratePerDay7": 4.3,
-      "ratePerDay30": 5.3,
+      "ratePerDay30": 5,
       "recoverable": false,
       "tecnico": false
     },
     {
       "key": "garimpo_technical_failure",
       "label": "garimpo_technical_failure",
-      "d7": 27,
-      "d15": 46,
-      "d30": 97,
+      "d7": 26,
+      "d15": 45,
+      "d30": 96,
       "hoje": 0,
       "share": 1.4,
-      "ratePerDay7": 3.9,
+      "ratePerDay7": 3.7,
       "ratePerDay30": 3.2,
       "recoverable": false,
       "tecnico": false
@@ -193,12 +193,12 @@
     {
       "key": "lost_low_volume",
       "label": "Volume / mercado baixo",
-      "d7": 24,
-      "d15": 33,
+      "d7": 23,
+      "d15": 31,
       "d30": 76,
       "hoje": 0,
       "share": 1.1,
-      "ratePerDay7": 3.4,
+      "ratePerDay7": 3.3,
       "ratePerDay30": 2.5,
       "recoverable": false,
       "tecnico": false
@@ -207,31 +207,31 @@
   "providers": [
     {
       "name": "apollo",
-      "calls": 10776,
-      "successRate": 86,
-      "errorRate": 14,
-      "credits": 1829,
-      "brl": 91.45
+      "calls": 10257,
+      "successRate": 85,
+      "errorRate": 15,
+      "credits": 1810,
+      "brl": 90.5
     },
     {
       "name": "debounce",
-      "calls": 680,
+      "calls": 661,
       "successRate": 100,
       "errorRate": 0,
-      "credits": 540,
-      "brl": 10.8
+      "credits": 522,
+      "brl": 10.44
     },
     {
       "name": "cnpja",
-      "calls": 225,
-      "successRate": 37,
-      "errorRate": 63,
-      "credits": 69,
-      "brl": 17.25
+      "calls": 220,
+      "successRate": 39,
+      "errorRate": 61,
+      "credits": 70,
+      "brl": 17.5
     },
     {
       "name": "fullenrich",
-      "calls": 921,
+      "calls": 919,
       "successRate": 1,
       "errorRate": 99,
       "credits": 69,
@@ -239,31 +239,31 @@
     },
     {
       "name": "findymail",
-      "calls": 940,
+      "calls": 939,
       "successRate": 12,
       "errorRate": 88,
       "credits": 44,
       "brl": 17.6
     },
     {
-      "name": "gemini",
-      "calls": 11612,
-      "successRate": 16,
-      "errorRate": 84,
-      "credits": 0,
-      "brl": 0
-    },
-    {
       "name": "semrush",
-      "calls": 15948,
+      "calls": 15657,
       "successRate": 100,
       "errorRate": 0,
       "credits": 0,
       "brl": 0
     },
     {
+      "name": "gemini",
+      "calls": 11286,
+      "successRate": 16,
+      "errorRate": 84,
+      "credits": 0,
+      "brl": 0
+    },
+    {
       "name": "brasilapi",
-      "calls": 415,
+      "calls": 413,
       "successRate": 99,
       "errorRate": 1,
       "credits": 0,
@@ -271,7 +271,7 @@
     },
     {
       "name": "lusha",
-      "calls": 907,
+      "calls": 905,
       "successRate": 0,
       "errorRate": 100,
       "credits": 0,
@@ -304,11 +304,11 @@
     "novo460": 0,
     "requa461": 0,
     "cs462": 1,
-    "bb463": 1,
+    "bb463": 2,
     "bbp464": 21,
-    "golpes465": 61,
+    "golpes465": 55,
     "vm466": 0,
-    "garimpo467": 2,
+    "garimpo467": 0,
     "prospeccao434": 496
   },
   "sources": {
@@ -345,7 +345,7 @@
     ],
     "2026-11-17": [
       0,
-      110,
+      0,
       31,
       2,
       25,
@@ -433,7 +433,7 @@
     ],
     "2026-11-15": [
       0,
-      115,
+      0,
       4,
       1,
       2,
@@ -513,7 +513,7 @@
     ],
     "2026-11-20": [
       0,
-      53,
+      0,
       12,
       0,
       1,
@@ -521,7 +521,7 @@
     ],
     "2026-11-19": [
       0,
-      24,
+      0,
       18,
       1,
       2,
@@ -529,7 +529,7 @@
     ],
     "2026-11-16": [
       0,
-      88,
+      0,
       19,
       6,
       1,
@@ -562,16 +562,8 @@
     "2026-11-05": [
       0,
       0,
-      11,
-      1,
-      3,
-      0
-    ],
-    "2026-11-04": [
+      8,
       0,
-      0,
-      11,
-      2,
       2,
       0
     ],
@@ -599,10 +591,18 @@
       0,
       0
     ],
+    "2026-12-21": [
+      0,
+      16,
+      0,
+      0,
+      0,
+      0
+    ],
     "2026-12-20": [
       0,
-      20,
-      0,
+      24,
+      1,
       0,
       0,
       0
@@ -657,7 +657,7 @@
     ],
     "2026-11-21": [
       0,
-      35,
+      21,
       4,
       9,
       0,
@@ -665,26 +665,10 @@
     ],
     "2026-11-18": [
       0,
-      86,
+      0,
       4,
       5,
       1,
-      0
-    ],
-    "2026-11-14": [
-      0,
-      24,
-      0,
-      0,
-      0,
-      0
-    ],
-    "2026-11-13": [
-      0,
-      6,
-      11,
-      0,
-      0,
       0
     ],
     "2026-11-10": [
@@ -694,10 +678,19 @@
       0,
       0,
       0
+    ],
+    "2026-11-13": [
+      0,
+      0,
+      11,
+      0,
+      0,
+      0
     ]
   },
   "cohortLostCSDaily": {
-    "2026-12-20": 19,
+    "2026-12-21": 16,
+    "2026-12-20": 23,
     "2026-12-19": 48,
     "2026-12-18": 61,
     "2026-12-17": 193,
@@ -726,63 +719,55 @@
     "2026-11-24": 157,
     "2026-11-23": 86,
     "2026-11-22": 17,
-    "2026-11-21": 35,
-    "2026-11-20": 53,
-    "2026-11-19": 24,
-    "2026-11-18": 86,
-    "2026-11-17": 110,
-    "2026-11-16": 88,
-    "2026-11-15": 115,
-    "2026-11-14": 24,
-    "2026-11-13": 6
+    "2026-11-21": 21
   },
   "csHistogram": {
     "threshold": 2,
     "buckets": [
       {
         "range": "0–1",
-        "total": 3033,
+        "total": 2983,
         "approved": 0,
-        "reproved": 3033
+        "reproved": 2983
       },
       {
         "range": "1–2",
-        "total": 98,
+        "total": 96,
         "approved": 0,
-        "reproved": 98
+        "reproved": 96
       },
       {
         "range": "2–3",
-        "total": 86,
-        "approved": 86,
+        "total": 81,
+        "approved": 81,
         "reproved": 0
       },
       {
         "range": "3–4",
-        "total": 73,
-        "approved": 73,
+        "total": 71,
+        "approved": 71,
         "reproved": 0
       },
       {
         "range": "≥4",
-        "total": 18,
-        "approved": 18,
+        "total": 17,
+        "approved": 17,
         "reproved": 0
       }
     ],
     "avgApproved": 2.84,
     "avgReproved": 0.07,
-    "distinctDeals": 3308
+    "distinctDeals": 3248
   },
   "csDimensions": {
     "max": 1,
-    "nApproved": 177,
-    "nReproved": 3131,
+    "nApproved": 169,
+    "nReproved": 3079,
     "approved": {
-      "semrush": 0.9,
+      "semrush": 0.89,
       "investment": 0.79,
-      "employees": 0.71,
-      "instagram": 0.44
+      "employees": 0.73,
+      "instagram": 0.43
     },
     "reproved": {
       "semrush": 0.01,
@@ -792,7 +777,7 @@
     },
     "missingReproved": {
       "volume": 10,
-      "investment": 31,
+      "investment": 30,
       "employees": 83,
       "instagram": 87
     }
@@ -801,9 +786,9 @@
     {
       "type": "lost_weak_pure_brand",
       "label": "Marca fraca",
-      "count": 2555,
-      "count7": 833,
-      "deals": 2550,
+      "count": 2518,
+      "count7": 791,
+      "deals": 2513,
       "unresolved": 0,
       "maxRetries": 0,
       "stage": "company_score",
@@ -830,14 +815,14 @@
     {
       "type": "cs_reviewed_cycle_pending",
       "label": "cs_reviewed_cycle_pending",
-      "count": 1353,
-      "count7": 432,
-      "deals": 1353,
-      "unresolved": 1173,
+      "count": 1357,
+      "count7": 399,
+      "deals": 1357,
+      "unresolved": 1176,
       "maxRetries": 2686,
       "stage": "company_score",
       "detail": "{\"phase\":\"inputs_pending\",\"reason\":\"complementary_sources_unresolved\",\"nextPermittedAt\":\"2026-12-20T06:53:34.755Z\"}",
-      "mttrHours": 15.9,
+      "mttrHours": 15.8,
       "oldestUnresolvedDays": 30,
       "topOrgs": [],
       "tecnico": false,
@@ -846,9 +831,9 @@
     {
       "type": "lost_no_coverage",
       "label": "lost_no_coverage",
-      "count": 972,
-      "count7": 250,
-      "deals": 967,
+      "count": 978,
+      "count7": 229,
+      "deals": 973,
       "unresolved": 0,
       "maxRetries": 0,
       "stage": "company_score",
@@ -875,13 +860,13 @@
     {
       "type": "lost_cs_low",
       "label": "Company Score baixo",
-      "count": 514,
-      "count7": 178,
-      "deals": 513,
+      "count": 497,
+      "count7": 177,
+      "deals": 496,
       "unresolved": 0,
       "maxRetries": 0,
       "stage": "company_score",
-      "detail": "Company Score abaixo do mínimo [company_score_below_threshold] — CS 0.5/4.0 < 2",
+      "detail": "Company Score abaixo do mínimo [company_score_below_threshold] — CS 1.25/4.0 < 2",
       "mttrHours": 0,
       "oldestUnresolvedDays": 0,
       "topOrgs": [
@@ -904,9 +889,9 @@
     {
       "type": "lost_product_no_opportunity",
       "label": "lost_product_no_opportunity",
-      "count": 328,
-      "count7": 120,
-      "deals": 328,
+      "count": 326,
+      "count7": 124,
+      "deals": 326,
       "unresolved": 0,
       "maxRetries": 0,
       "stage": "product_gd",
@@ -915,15 +900,44 @@
       "oldestUnresolvedDays": 0,
       "topOrgs": [
         {
-          "n": "Loja Open",
+          "n": "UniBH",
           "c": 1
         },
         {
-          "n": "Compra Agora",
+          "n": "MWM Motores",
           "c": 1
         },
         {
-          "n": "Lawgic",
+          "n": "Centro Universitário Uninorte",
+          "c": 1
+        }
+      ],
+      "tecnico": false,
+      "recoverable": false
+    },
+    {
+      "type": "gd_waiting_api",
+      "label": "gd_waiting_api",
+      "count": 223,
+      "count7": 48,
+      "deals": 223,
+      "unresolved": 208,
+      "maxRetries": 178,
+      "stage": "product_gd",
+      "detail": "GD: identidade não confirmada (fetch_error) — score suspenso",
+      "mttrHours": 30.9,
+      "oldestUnresolvedDays": 29,
+      "topOrgs": [
+        {
+          "n": "Estudar Fora",
+          "c": 1
+        },
+        {
+          "n": "Exto",
+          "c": 1
+        },
+        {
+          "n": "Organiza",
           "c": 1
         }
       ],
@@ -933,9 +947,9 @@
     {
       "type": "lost_garimpo_no_contacts",
       "label": "lost_garimpo_no_contacts",
-      "count": 207,
-      "count7": 111,
-      "deals": 151,
+      "count": 209,
+      "count7": 110,
+      "deals": 153,
       "unresolved": 0,
       "maxRetries": 0,
       "stage": "contatos",
@@ -960,46 +974,17 @@
       "recoverable": false
     },
     {
-      "type": "gd_waiting_api",
-      "label": "gd_waiting_api",
-      "count": 201,
-      "count7": 23,
-      "deals": 201,
-      "unresolved": 186,
-      "maxRetries": 178,
-      "stage": "product_gd",
-      "detail": "GD: identidade não confirmada (fetch_error) — score suspenso",
-      "mttrHours": 30.9,
-      "oldestUnresolvedDays": 30,
-      "topOrgs": [
-        {
-          "n": "Quadros Decorativos",
-          "c": 1
-        },
-        {
-          "n": "ats informática",
-          "c": 1
-        },
-        {
-          "n": "Dimy",
-          "c": 1
-        }
-      ],
-      "tecnico": false,
-      "recoverable": false
-    },
-    {
       "type": "garimpo_insufficient_data",
       "label": "garimpo_insufficient_data",
-      "count": 160,
+      "count": 151,
       "count7": 30,
-      "deals": 143,
-      "unresolved": 50,
+      "deals": 134,
+      "unresolved": 41,
       "maxRetries": 91,
       "stage": "contatos",
       "detail": "Fontes do Garimpo não concluíram: Enrique: busca incompleta ou degradada | Enrique: atuação no Brasil não confirmada | Enrique: insufficient_geography | Enrique",
       "mttrHours": 17.3,
-      "oldestUnresolvedDays": 30,
+      "oldestUnresolvedDays": 28,
       "topOrgs": [
         {
           "n": "Brasil Desmanche",
@@ -1020,15 +1005,15 @@
     {
       "type": "garimpo_technical_failure",
       "label": "garimpo_technical_failure",
-      "count": 97,
-      "count7": 27,
-      "deals": 81,
-      "unresolved": 31,
+      "count": 96,
+      "count7": 26,
+      "deals": 80,
+      "unresolved": 29,
       "maxRetries": 18,
       "stage": "contatos",
       "detail": "CRM: reconciliação pendente; corrigir gravação/vínculo antes de avançar, sem nova busca. (tentativa técnica 6/3).",
-      "mttrHours": 15.9,
-      "oldestUnresolvedDays": 29,
+      "mttrHours": 17,
+      "oldestUnresolvedDays": 28,
       "topOrgs": [
         {
           "n": "Cheirinho de Neném",
@@ -1050,7 +1035,7 @@
       "type": "lost_low_volume",
       "label": "Volume / mercado baixo",
       "count": 76,
-      "count7": 24,
+      "count7": 23,
       "deals": 76,
       "unresolved": 0,
       "maxRetries": 0,
@@ -1076,39 +1061,10 @@
       "recoverable": false
     },
     {
-      "type": "bbp_aguardando_monitoria",
-      "label": "bbp_aguardando_monitoria",
-      "count": 48,
-      "count7": 27,
-      "deals": 48,
-      "unresolved": 24,
-      "maxRetries": 29,
-      "stage": "monitoria",
-      "detail": "Monitoria VC (buy box) ainda não concluída — aguardando a pescaria terminar pra pontuar o Product Score BBP. Card mantido na etapa, NÃO reprovado.",
-      "mttrHours": 252.2,
-      "oldestUnresolvedDays": 27,
-      "topOrgs": [
-        {
-          "n": "Speedo",
-          "c": 1
-        },
-        {
-          "n": "Farma Conde",
-          "c": 1
-        },
-        {
-          "n": "zema",
-          "c": 1
-        }
-      ],
-      "tecnico": false,
-      "recoverable": false
-    },
-    {
       "type": "lost_garimpo_no_valid_channels",
       "label": "lost_garimpo_no_valid_channels",
       "count": 46,
-      "count7": 36,
+      "count7": 30,
       "deals": 31,
       "unresolved": 0,
       "maxRetries": 0,
@@ -1128,6 +1084,35 @@
         {
           "n": "ZELO",
           "c": 4
+        }
+      ],
+      "tecnico": false,
+      "recoverable": false
+    },
+    {
+      "type": "bbp_aguardando_monitoria",
+      "label": "bbp_aguardando_monitoria",
+      "count": 44,
+      "count7": 26,
+      "deals": 44,
+      "unresolved": 24,
+      "maxRetries": 29,
+      "stage": "monitoria",
+      "detail": "Monitoria VC (buy box) ainda não concluída — aguardando a pescaria terminar pra pontuar o Product Score BBP. Card mantido na etapa, NÃO reprovado.",
+      "mttrHours": 243.5,
+      "oldestUnresolvedDays": 28,
+      "topOrgs": [
+        {
+          "n": "Speedo",
+          "c": 1
+        },
+        {
+          "n": "Farma Conde",
+          "c": 1
+        },
+        {
+          "n": "zema",
+          "c": 1
         }
       ],
       "tecnico": false,
@@ -1165,9 +1150,9 @@
     {
       "type": "lost_outside_brazil",
       "label": "lost_outside_brazil",
-      "count": 29,
-      "count7": 3,
-      "deals": 27,
+      "count": 28,
+      "count7": 2,
+      "deals": 26,
       "unresolved": 0,
       "maxRetries": 0,
       "stage": "company_score",
@@ -1194,15 +1179,15 @@
     {
       "type": "outside_brazil",
       "label": "outside_brazil",
-      "count": 27,
-      "count7": 3,
-      "deals": 27,
-      "unresolved": 27,
+      "count": 26,
+      "count7": 2,
+      "deals": 26,
+      "unresolved": 26,
       "maxRetries": 1,
       "stage": "pre_monitoria",
       "detail": "Empresa fora do BR (Apollo: United States, sem CNPJ) — Branddi é BR-only",
       "mttrHours": null,
-      "oldestUnresolvedDays": 29,
+      "oldestUnresolvedDays": 30,
       "topOrgs": [
         {
           "n": "Whatsapp",
@@ -1231,7 +1216,7 @@
       "stage": "monitoria",
       "detail": "identity_unconfirmed: Identidade do sinal VC não confirmada para a chave solicitada; confirmar referência de origem.",
       "mttrHours": 229.5,
-      "oldestUnresolvedDays": 16,
+      "oldestUnresolvedDays": 17,
       "topOrgs": [
         {
           "n": "Antarctica",
@@ -1279,35 +1264,6 @@
       "recoverable": false
     },
     {
-      "type": "lost_ps_low",
-      "label": "Product Score baixo",
-      "count": 11,
-      "count7": 3,
-      "deals": 11,
-      "unresolved": 0,
-      "maxRetries": 0,
-      "stage": "monitoria",
-      "detail": "Product Score Buy Box Protection abaixo do mínimo [product_score_bbp_below_threshold] — BBP baixo potencial (seller-tier) — 4 seller(s) únicos capturados · T0 ·",
-      "mttrHours": 0,
-      "oldestUnresolvedDays": 0,
-      "topOrgs": [
-        {
-          "n": "Guaraná Antárctica",
-          "c": 1
-        },
-        {
-          "n": "Tip Top",
-          "c": 1
-        },
-        {
-          "n": "Luuna Sleep",
-          "c": 1
-        }
-      ],
-      "tecnico": false,
-      "recoverable": true
-    },
-    {
       "type": "lost_garimpo_incomplete_identity",
       "label": "lost_garimpo_incomplete_identity",
       "count": 11,
@@ -1340,7 +1296,7 @@
       "type": "lost_bet_segment",
       "label": "lost_bet_segment",
       "count": 10,
-      "count7": 5,
+      "count7": 2,
       "deals": 10,
       "unresolved": 0,
       "maxRetries": 0,
@@ -1366,11 +1322,69 @@
       "recoverable": false
     },
     {
-      "type": "lost_nonbr_junk",
-      "label": "Lixo / não-brasileiro",
-      "count": 9,
+      "type": "lost_ps_low",
+      "label": "Product Score baixo",
+      "count": 10,
+      "count7": 3,
+      "deals": 10,
+      "unresolved": 0,
+      "maxRetries": 0,
+      "stage": "monitoria",
+      "detail": "Product Score Buy Box Protection abaixo do mínimo [product_score_bbp_below_threshold] — BBP baixo potencial (seller-tier) — 4 seller(s) únicos capturados · T0 ·",
+      "mttrHours": 0,
+      "oldestUnresolvedDays": 0,
+      "topOrgs": [
+        {
+          "n": "Guaraná Antárctica",
+          "c": 1
+        },
+        {
+          "n": "Tip Top",
+          "c": 1
+        },
+        {
+          "n": "Luuna Sleep",
+          "c": 1
+        }
+      ],
+      "tecnico": false,
+      "recoverable": true
+    },
+    {
+      "type": "garimpo_no_search_possible",
+      "label": "garimpo_no_search_possible",
+      "count": 8,
       "count7": 2,
       "deals": 8,
+      "unresolved": 0,
+      "maxRetries": 0,
+      "stage": "contatos",
+      "detail": "Teto do ciclo atingido sem nenhuma busca de pessoas executada (causa: source_unavailable). Sem perda: falta identificar a operação brasileira (domínio/CNPJ).",
+      "mttrHours": 23.6,
+      "oldestUnresolvedDays": 0,
+      "topOrgs": [
+        {
+          "n": "Machine Seeker",
+          "c": 1
+        },
+        {
+          "n": "Impera Embalagens",
+          "c": 1
+        },
+        {
+          "n": "Dicas Barcelona",
+          "c": 1
+        }
+      ],
+      "tecnico": false,
+      "recoverable": false
+    },
+    {
+      "type": "lost_nonbr_junk",
+      "label": "Lixo / não-brasileiro",
+      "count": 8,
+      "count7": 0,
+      "deals": 7,
       "unresolved": 0,
       "maxRetries": 0,
       "stage": "company_score",
@@ -1395,35 +1409,6 @@
       "recoverable": false
     },
     {
-      "type": "garimpo_no_search_possible",
-      "label": "garimpo_no_search_possible",
-      "count": 8,
-      "count7": 2,
-      "deals": 8,
-      "unresolved": 1,
-      "maxRetries": 0,
-      "stage": "contatos",
-      "detail": "Teto do ciclo atingido sem nenhuma busca de pessoas executada (causa: source_unavailable). Sem perda: falta identificar a operação brasileira (domínio/CNPJ).",
-      "mttrHours": 14.1,
-      "oldestUnresolvedDays": 3,
-      "topOrgs": [
-        {
-          "n": "Machine Seeker",
-          "c": 1
-        },
-        {
-          "n": "Impera Embalagens",
-          "c": 1
-        },
-        {
-          "n": "Dicas Barcelona",
-          "c": 1
-        }
-      ],
-      "tecnico": false,
-      "recoverable": false
-    },
-    {
       "type": "cs_data_pending",
       "label": "cs_data_pending",
       "count": 8,
@@ -1434,7 +1419,7 @@
       "stage": "company_score",
       "detail": "CS inconclusivo: complementary_sources_unresolved. Próxima tentativa técnica após 2026-12-10T20:01:51.390Z.",
       "mttrHours": null,
-      "oldestUnresolvedDays": 10,
+      "oldestUnresolvedDays": 11,
       "topOrgs": [
         {
           "n": "Cruzeiro do Sul Patriarca",
@@ -1492,7 +1477,7 @@
       "stage": "contatos",
       "detail": "Enrique: recibo da busca atual não admitido; revisar serviço, revisão e continuação retida. Não refazer a prova de identidade nem reiniciar fontes. (tentativa t",
       "mttrHours": 3.3,
-      "oldestUnresolvedDays": 19,
+      "oldestUnresolvedDays": 20,
       "topOrgs": [
         {
           "n": "Bwin",
@@ -1513,15 +1498,15 @@
     {
       "type": "gd_outcome_context_unconfirmed",
       "label": "gd_outcome_context_unconfirmed",
-      "count": 4,
-      "count7": 2,
-      "deals": 4,
-      "unresolved": 4,
+      "count": 5,
+      "count7": 3,
+      "deals": 5,
+      "unresolved": 5,
       "maxRetries": 1349,
       "stage": "product_gd",
       "detail": "Identidade/ciclo, claim exclusivo ou checkpoint do desfecho não confirmado. Não repetir Lost; claim sem ACK exige recibo autenticado ou revisão manual.",
       "mttrHours": null,
-      "oldestUnresolvedDays": 19,
+      "oldestUnresolvedDays": 20,
       "topOrgs": [
         {
           "n": "Bioart",
@@ -1535,7 +1520,7 @@
       "type": "lost_branddi_client",
       "label": "lost_branddi_client",
       "count": 4,
-      "count7": 2,
+      "count7": 0,
       "deals": 4,
       "unresolved": 0,
       "maxRetries": 0,
@@ -1571,7 +1556,7 @@
       "stage": "contatos",
       "detail": "Falha técnica do Garimpo repetida por cerca de 24h (tentativa 9). Corrigir a integração; o card segue tentando sozinho e não é encerrado.",
       "mttrHours": 23.8,
-      "oldestUnresolvedDays": 14,
+      "oldestUnresolvedDays": 15,
       "topOrgs": [
         {
           "n": "Descabeladas",
@@ -1593,14 +1578,14 @@
       "type": "gd_cleanup_unconfirmed",
       "label": "gd_cleanup_unconfirmed",
       "count": 3,
-      "count7": 1,
+      "count7": 2,
       "deals": 3,
       "unresolved": 3,
       "maxRetries": 1,
       "stage": "product_gd",
       "detail": "gd_checkpoint_unavailable",
       "mttrHours": null,
-      "oldestUnresolvedDays": 30,
+      "oldestUnresolvedDays": 10,
       "topOrgs": [],
       "tecnico": false,
       "recoverable": false
@@ -1611,12 +1596,12 @@
       "count": 3,
       "count7": 3,
       "deals": 3,
-      "unresolved": 3,
+      "unresolved": 2,
       "maxRetries": 0,
       "stage": "envio_evento",
       "detail": "destinatário não informado — Lead sem e-mail de contato — relatório gerado, mas sem destinatário pro envio.",
-      "mttrHours": null,
-      "oldestUnresolvedDays": 2,
+      "mttrHours": 74.6,
+      "oldestUnresolvedDays": 4,
       "topOrgs": [],
       "tecnico": false,
       "recoverable": false
@@ -1625,7 +1610,7 @@
       "type": "pescaria_is_branddi_client",
       "label": "pescaria_is_branddi_client",
       "count": 3,
-      "count7": 2,
+      "count7": 0,
       "deals": 3,
       "unresolved": 0,
       "maxRetries": 0,
@@ -1661,7 +1646,7 @@
       "stage": "contatos",
       "detail": "Contatos já ligados ao card sem vínculo atual com a operação brasileira confirmado; busca deste ciclo sem contato novo elegível. Sem perda e sem nova busca nest",
       "mttrHours": 70.1,
-      "oldestUnresolvedDays": 13,
+      "oldestUnresolvedDays": 14,
       "topOrgs": [
         {
           "n": "Hytera",
@@ -1672,6 +1657,22 @@
           "c": 1
         }
       ],
+      "tecnico": false,
+      "recoverable": false
+    },
+    {
+      "type": "gd_cleanup_manual_review",
+      "label": "gd_cleanup_manual_review",
+      "count": 1,
+      "count7": 1,
+      "deals": 1,
+      "unresolved": 1,
+      "maxRetries": 0,
+      "stage": "product_gd",
+      "detail": "Teto de três tentativas de cleanup atingido; revisar o mesmo recibo, sem repetir Lost ou captura.",
+      "mttrHours": null,
+      "oldestUnresolvedDays": 0,
+      "topOrgs": [],
       "tecnico": false,
       "recoverable": false
     },
@@ -1707,7 +1708,7 @@
       "stage": "product_gd",
       "detail": "GD 0/4 (0 takedown, 0 suspeitos) < 2",
       "mttrHours": null,
-      "oldestUnresolvedDays": 19,
+      "oldestUnresolvedDays": 20,
       "topOrgs": [
         {
           "n": "Bioart",
@@ -1749,7 +1750,7 @@
       "stage": "pre_monitoria",
       "detail": "Domínio \"instagram.com\" inválido (domain_placeholder)",
       "mttrHours": null,
-      "oldestUnresolvedDays": 20,
+      "oldestUnresolvedDays": 21,
       "topOrgs": [
         {
           "n": "instagram",
@@ -1791,7 +1792,7 @@
       "stage": "pre_monitoria",
       "detail": "Repassa é cliente Branddi — não prospectar",
       "mttrHours": null,
-      "oldestUnresolvedDays": 27,
+      "oldestUnresolvedDays": 28,
       "topOrgs": [
         {
           "n": "Repassa",
@@ -1803,10 +1804,10 @@
     }
   ],
   "lossSummary": {
-    "total": 6775,
+    "total": 6737,
     "tecnico": 1,
-    "recuperavel": 3080,
-    "legitima": 3694
+    "recuperavel": 3025,
+    "legitima": 3711
   },
   "lossMeta": {
     "labels": {
@@ -1862,7 +1863,7 @@
     ]
   },
   "semrushBalance": {
-    "units": 1828030,
+    "units": 1821300,
     "perDay": 0,
     "runwayDays": null
   },
@@ -2695,29 +2696,8 @@
       "opecCredits": 3,
       "opecCost": 0.15
     },
-    "2026-11-04": {
-      "created": 13,
-      "lost": 14,
-      "lost462": 0,
-      "csScored": 0,
-      "csApproved": 0,
-      "autoTotal": 0,
-      "infra": 0,
-      "semrushUnits": 0,
-      "semrushCalls": 0,
-      "semrushHits": 0,
-      "contactsNew": 0,
-      "cEmail": 0,
-      "cLinkedin": 0,
-      "cPhone": 0,
-      "cApollo": 0,
-      "cVerified": 0,
-      "opecCalls": 0,
-      "opecCredits": 0,
-      "opecCost": 0
-    },
     "2026-11-18": {
-      "created": 95,
+      "created": 9,
       "lost": 181,
       "lost462": 132,
       "csScored": 0,
@@ -2738,9 +2718,9 @@
       "opecCost": 0.49
     },
     "2026-11-16": {
-      "created": 113,
-      "lost": 51,
-      "lost462": 36,
+      "created": 25,
+      "lost": 15,
+      "lost462": 0,
       "csScored": 0,
       "csApproved": 0,
       "autoTotal": 0,
@@ -2759,8 +2739,8 @@
       "opecCost": 0.1
     },
     "2026-11-13": {
-      "created": 17,
-      "lost": 22,
+      "created": 11,
+      "lost": 16,
       "lost462": 0,
       "csScored": 0,
       "csApproved": 0,
@@ -2906,8 +2886,8 @@
       "opecCost": 0.42
     },
     "2026-11-05": {
-      "created": 12,
-      "lost": 92,
+      "created": 8,
+      "lost": 52,
       "lost462": 0,
       "csScored": 0,
       "csApproved": 0,
@@ -2922,17 +2902,17 @@
       "cPhone": 0,
       "cApollo": 0,
       "cVerified": 0,
-      "opecCalls": 327,
-      "opecCredits": 1,
-      "opecCost": 0.02
+      "opecCalls": 0,
+      "opecCredits": 0,
+      "opecCost": 0
     },
-    "2026-12-20": {
-      "created": 20,
-      "lost": 35,
+    "2026-12-21": {
+      "created": 16,
+      "lost": 36,
       "lost462": 30,
-      "csScored": 31,
+      "csScored": 30,
       "csApproved": 0,
-      "autoTotal": 49,
+      "autoTotal": 79,
       "infra": 0,
       "semrushUnits": 0,
       "semrushCalls": 0,
@@ -2943,12 +2923,12 @@
       "cPhone": 0,
       "cApollo": 0,
       "cVerified": 0,
-      "opecCalls": 0,
+      "opecCalls": 10,
       "opecCredits": 0,
       "opecCost": 0,
       "csB": [
-        28,
-        0,
+        26,
+        1,
         0,
         0,
         0
@@ -2961,31 +2941,124 @@
         0
       ],
       "csSR": 1.75,
-      "csNR": 28,
+      "csNR": 27,
       "loss": {
-        "cs_reviewed_cycle_pending": 3,
-        "bbp_aguardando_monitoria": 4,
+        "cs_reviewed_cycle_pending": 5,
         "lost_weak_pure_brand": 24,
         "lost_product_no_opportunity": 5,
-        "lost_cs_low": 4,
-        "gd_waiting_api": 7,
-        "lost_no_coverage": 2
+        "gd_waiting_api": 31,
+        "lost_no_coverage": 4,
+        "bbp_aguardando_monitoria": 4,
+        "lost_garimpo_no_contacts": 1,
+        "gd_outcome_context_unconfirmed": 1,
+        "lost_cs_low": 2,
+        "gd_cleanup_manual_review": 1,
+        "gd_cleanup_unconfirmed": 1
       },
       "prov": {
-        "gemini": {
-          "c": 202,
-          "s": 1,
-          "cr": 0
-        },
         "semrush": {
-          "c": 121,
-          "s": 121,
+          "c": 120,
+          "s": 120,
           "cr": 0
         },
-        "brasilapi": {
+        "debounce": {
+          "c": 5,
+          "s": 5,
+          "cr": 5
+        },
+        "gemini": {
+          "c": 209,
+          "s": 5,
+          "cr": 0
+        },
+        "apollo": {
+          "c": 6,
+          "s": 6,
+          "cr": 0
+        },
+        "cnpja": {
           "c": 1,
           "s": 1,
           "cr": 0
+        },
+        "brasilapi": {
+          "c": 3,
+          "s": 3,
+          "cr": 0
+        }
+      }
+    },
+    "2026-12-20": {
+      "created": 25,
+      "lost": 58,
+      "lost462": 51,
+      "csScored": 54,
+      "csApproved": 0,
+      "autoTotal": 72,
+      "infra": 0,
+      "semrushUnits": 0,
+      "semrushCalls": 0,
+      "semrushHits": 0,
+      "contactsNew": 0,
+      "cEmail": 0,
+      "cLinkedin": 0,
+      "cPhone": 0,
+      "cApollo": 0,
+      "cVerified": 0,
+      "opecCalls": 16,
+      "opecCredits": 2,
+      "opecCost": 0.3,
+      "csB": [
+        48,
+        0,
+        0,
+        0,
+        0
+      ],
+      "csBA": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "csSR": 3.5,
+      "csNR": 48,
+      "loss": {
+        "gd_waiting_api": 7,
+        "lost_cs_low": 7,
+        "lost_weak_pure_brand": 40,
+        "lost_no_coverage": 4,
+        "bbp_aguardando_monitoria": 2,
+        "lost_product_no_opportunity": 6,
+        "lost_garimpo_no_contacts": 1,
+        "cs_reviewed_cycle_pending": 5
+      },
+      "prov": {
+        "gemini": {
+          "c": 251,
+          "s": 4,
+          "cr": 0
+        },
+        "semrush": {
+          "c": 216,
+          "s": 216,
+          "cr": 0
+        },
+        "apollo": {
+          "c": 10,
+          "s": 10,
+          "cr": 1
+        },
+        "brasilapi": {
+          "c": 5,
+          "s": 4,
+          "cr": 0
+        },
+        "cnpja": {
+          "c": 1,
+          "s": 1,
+          "cr": 1
         }
       }
     },
@@ -2995,7 +3068,7 @@
       "lost462": 98,
       "csScored": 98,
       "csApproved": 0,
-      "autoTotal": 142,
+      "autoTotal": 139,
       "infra": 0,
       "semrushUnits": 0,
       "semrushCalls": 0,
@@ -3032,8 +3105,7 @@
         "lost_cs_low": 10,
         "lost_low_volume": 2,
         "lost_product_no_opportunity": 16,
-        "bbp_aguardando_monitoria": 2,
-        "gd_waiting_api": 4
+        "gd_waiting_api": 3
       },
       "prov": {
         "gemini": {
@@ -3059,7 +3131,7 @@
       "lost462": 102,
       "csScored": 113,
       "csApproved": 2,
-      "autoTotal": 182,
+      "autoTotal": 179,
       "infra": 0,
       "semrushUnits": 0,
       "semrushCalls": 0,
@@ -3105,7 +3177,7 @@
         "lost_bbp_profile": 1,
         "garimpo_technical_failure": 1,
         "email_nao_enviado": 3,
-        "gd_waiting_api": 8
+        "gd_waiting_api": 5
       },
       "prov": {
         "gemini": {
@@ -3161,7 +3233,7 @@
       "lost462": 309,
       "csScored": 321,
       "csApproved": 5,
-      "autoTotal": 521,
+      "autoTotal": 520,
       "infra": 0,
       "semrushUnits": 0,
       "semrushCalls": 0,
@@ -3208,7 +3280,7 @@
         "lost_garimpo_no_valid_channels": 7,
         "garimpo_technical_failure": 7,
         "lost_bbp_profile": 5,
-        "gd_waiting_api": 2
+        "gd_waiting_api": 1
       },
       "prov": {
         "debounce": {
@@ -3470,7 +3542,7 @@
       "lost462": 83,
       "csScored": 92,
       "csApproved": 3,
-      "autoTotal": 148,
+      "autoTotal": 147,
       "infra": 0,
       "semrushUnits": 0,
       "semrushCalls": 0,
@@ -3514,7 +3586,7 @@
         "garimpo_technical_failure": 4,
         "lost_garimpo_no_contacts": 2,
         "lost_garimpo_no_valid_channels": 2,
-        "gd_waiting_api": 5
+        "gd_waiting_api": 4
       },
       "prov": {
         "gemini": {
@@ -4559,7 +4631,7 @@
         },
         "apollo": {
           "c": 334,
-          "s": 284,
+          "s": 285,
           "cr": 133
         },
         "cnpja": {
@@ -4670,8 +4742,8 @@
           "cr": 103
         },
         "semrush": {
-          "c": 804,
-          "s": 804,
+          "c": 803,
+          "s": 803,
           "cr": 0
         },
         "cnpja": {
@@ -5013,12 +5085,12 @@
       }
     },
     "2026-11-21": {
-      "created": 48,
+      "created": 34,
       "lost": 77,
       "lost462": 72,
-      "csScored": 89,
-      "csApproved": 8,
-      "autoTotal": 95,
+      "csScored": 49,
+      "csApproved": 3,
+      "autoTotal": 43,
       "infra": 0,
       "semrushUnits": 0,
       "semrushCalls": 0,
@@ -5033,79 +5105,67 @@
       "opecCredits": 2,
       "opecCost": 0.1,
       "csB": [
-        68,
+        38,
         1,
-        5,
         2,
-        1
+        1,
+        0
       ],
       "csBA": [
         0,
         0,
-        5,
         2,
-        1
+        1,
+        0
       ],
-      "csSR": 3.5,
-      "csNR": 69,
-      "csSA": 21,
-      "csNA": 8,
+      "csSR": 3.25,
+      "csNR": 39,
+      "csSA": 7.75,
+      "csNA": 3,
       "loss": {
-        "lost_weak_pure_brand": 57,
-        "lost_cs_low": 11,
+        "lost_weak_pure_brand": 31,
+        "lost_cs_low": 7,
         "lost_bbp_profile": 1,
         "lost_no_coverage": 1,
-        "outside_brazil": 2,
-        "lost_outside_brazil": 2,
-        "lost_invalid_data": 1,
-        "lost_product_no_opportunity": 3,
-        "cs_reviewed_cycle_pending": 1,
-        "garimpo_insufficient_data": 8,
-        "garimpo_technical_failure": 1,
-        "lost_ps_low": 1,
-        "bbp_aguardando_monitoria": 4,
-        "gd_waiting_api": 2
+        "outside_brazil": 1,
+        "lost_outside_brazil": 1,
+        "lost_invalid_data": 1
       },
       "prov": {
         "gemini": {
-          "c": 588,
-          "s": 39,
+          "c": 114,
+          "s": 1,
           "cr": 0
         },
         "semrush": {
-          "c": 319,
-          "s": 319,
+          "c": 183,
+          "s": 183,
           "cr": 0
         },
         "apollo": {
-          "c": 545,
-          "s": 538,
-          "cr": 3
-        },
-        "debounce": {
-          "c": 19,
-          "s": 19,
-          "cr": 19
-        },
-        "brasilapi": {
-          "c": 8,
-          "s": 8,
+          "c": 132,
+          "s": 130,
           "cr": 0
         },
-        "cnpja": {
-          "c": 5,
-          "s": 0,
+        "debounce": {
+          "c": 10,
+          "s": 10,
+          "cr": 10
+        },
+        "brasilapi": {
+          "c": 2,
+          "s": 2,
           "cr": 0
         }
       }
     },
     "2026-11-20": {
-      "created": 65,
+      "created": 12,
       "lost": 80,
       "lost462": 74,
-      "csScored": 90,
-      "csApproved": 3,
-      "autoTotal": 80,
+      "csScored": 0,
+      "csApproved": 0,
+      "autoTotal": 0,
       "infra": 0,
       "semrushUnits": 0,
       "semrushCalls": 0,
@@ -5118,85 +5178,10 @@
       "cVerified": 0,
       "opecCalls": 17,
       "opecCredits": 1,
-      "opecCost": 0.05,
-      "csB": [
-        67,
-        3,
-        2,
-        1,
-        0
-      ],
-      "csBA": [
-        0,
-        0,
-        2,
-        1,
-        0
-      ],
-      "csSR": 8,
-      "csNR": 70,
-      "csSA": 8.25,
-      "csNA": 3,
-      "loss": {
-        "lost_cs_low": 18,
-        "lost_weak_pure_brand": 51,
-        "gd_waiting_api": 1,
-        "garimpo_insufficient_data": 1,
-        "lost_product_no_opportunity": 5,
-        "lost_nonbr_junk": 1,
-        "gd_cleanup_unconfirmed": 1,
-        "cs_reviewed_cycle_pending": 2
-      },
-      "prov": {
-        "gemini": {
-          "c": 110,
-          "s": 9,
-          "cr": 0
-        },
-        "apollo": {
-          "c": 122,
-          "s": 117,
-          "cr": 17
-        },
-        "semrush": {
-          "c": 369,
-          "s": 369,
-          "cr": 0
-        },
-        "debounce": {
-          "c": 15,
-          "s": 15,
-          "cr": 14
-        },
-        "fullenrich": {
-          "c": 2,
-          "s": 0,
-          "cr": 0
-        },
-        "lusha": {
-          "c": 2,
-          "s": 0,
-          "cr": 0
-        },
-        "cnpja": {
-          "c": 2,
-          "s": 0,
-          "cr": 0
-        },
-        "brasilapi": {
-          "c": 3,
-          "s": 3,
-          "cr": 0
-        },
-        "findymail": {
-          "c": 1,
-          "s": 0,
-          "cr": 0
-        }
-      }
+      "opecCost": 0.05
     },
     "2026-11-19": {
-      "created": 43,
+      "created": 19,
       "lost": 95,
       "lost462": 77,
       "csScored": 0,
@@ -5217,9 +5202,9 @@
       "opecCost": 0
     },
     "2026-11-17": {
-      "created": 143,
-      "lost": 176,
-      "lost462": 166,
+      "created": 33,
+      "lost": 162,
+      "lost462": 152,
       "csScored": 0,
       "csApproved": 0,
       "autoTotal": 0,
@@ -5238,7 +5223,7 @@
       "opecCost": 9.3
     },
     "2026-11-15": {
-      "created": 120,
+      "created": 5,
       "lost": 1,
       "lost462": 0,
       "csScored": 0,
@@ -5259,7 +5244,7 @@
       "opecCost": 0
     },
     "2026-11-14": {
-      "created": 24,
+      "created": 0,
       "lost": 14,
       "lost462": 0,
       "csScored": 0,
@@ -5282,261 +5267,6 @@
   },
   "truncations": [],
   "incidentHistory": [
-    {
-      "date": "2026-11-04",
-      "types": {
-        "lost_weak_pure_brand": {
-          "count": 9100,
-          "unresolved": 0,
-          "deals": 9094
-        },
-        "cs_data_pending": {
-          "count": 4690,
-          "unresolved": 2052,
-          "deals": 4578
-        },
-        "lost_no_coverage": {
-          "count": 4185,
-          "unresolved": 0,
-          "deals": 4185
-        },
-        "bbp_aguardando_monitoria": {
-          "count": 935,
-          "unresolved": 511,
-          "deals": 925
-        },
-        "lost_cs_low": {
-          "count": 933,
-          "unresolved": 0,
-          "deals": 930
-        },
-        "cs_endpoint_failed": {
-          "count": 488,
-          "unresolved": 1,
-          "deals": 487
-        },
-        "cs_backlog_preparation_exhausted": {
-          "count": 331,
-          "unresolved": 331,
-          "deals": 331
-        },
-        "garimpo_insufficient_data": {
-          "count": 226,
-          "unresolved": 102,
-          "deals": 214
-        },
-        "lost_other": {
-          "count": 166,
-          "unresolved": 0,
-          "deals": 162
-        },
-        "garimpo_technical_failure": {
-          "count": 152,
-          "unresolved": 59,
-          "deals": 149
-        },
-        "lost_ps_low": {
-          "count": 136,
-          "unresolved": 0,
-          "deals": 135
-        },
-        "lost_low_volume": {
-          "count": 106,
-          "unresolved": 0,
-          "deals": 102
-        },
-        "bbp_seller_signal_error": {
-          "count": 102,
-          "unresolved": 94,
-          "deals": 102
-        },
-        "lost_product_no_opportunity": {
-          "count": 100,
-          "unresolved": 0,
-          "deals": 98
-        },
-        "lost_garimpo_company_domain_not_found": {
-          "count": 97,
-          "unresolved": 0,
-          "deals": 97
-        },
-        "lost_invalid_data": {
-          "count": 85,
-          "unresolved": 0,
-          "deals": 85
-        },
-        "lost_garimpo_incomplete_source_unavailable": {
-          "count": 68,
-          "unresolved": 0,
-          "deals": 68
-        },
-        "bbp_scores_upsert_failed": {
-          "count": 55,
-          "unresolved": 50,
-          "deals": 55
-        },
-        "lost_bbp_profile": {
-          "count": 44,
-          "unresolved": 0,
-          "deals": 43
-        },
-        "lost_no_potential": {
-          "count": 35,
-          "unresolved": 0,
-          "deals": 33
-        },
-        "gd_no_opportunity": {
-          "count": 34,
-          "unresolved": 19,
-          "deals": 34
-        },
-        "lost_duplicate": {
-          "count": 31,
-          "unresolved": 0,
-          "deals": 28
-        },
-        "pipedrive_persons_terminal_verification_failed": {
-          "count": 29,
-          "unresolved": 5,
-          "deals": 29
-        },
-        "gd_outcome_context_unconfirmed": {
-          "count": 28,
-          "unresolved": 27,
-          "deals": 28
-        },
-        "gd_waiting_api": {
-          "count": 28,
-          "unresolved": 18,
-          "deals": 28
-        },
-        "lost_outside_brazil": {
-          "count": 26,
-          "unresolved": 0,
-          "deals": 26
-        },
-        "cs_current_domain_review_unconfirmed": {
-          "count": 25,
-          "unresolved": 25,
-          "deals": 25
-        },
-        "outside_brazil": {
-          "count": 24,
-          "unresolved": 23,
-          "deals": 24
-        },
-        "cs_cache_revalidation_preflight_unconfirmed": {
-          "count": 19,
-          "unresolved": 9,
-          "deals": 19
-        },
-        "garimpo_completion_unknown": {
-          "count": 15,
-          "unresolved": 5,
-          "deals": 15
-        },
-        "lost_garimpo_incomplete_geography": {
-          "count": 13,
-          "unresolved": 0,
-          "deals": 13
-        },
-        "claim_delivery_unverified": {
-          "count": 11,
-          "unresolved": 7,
-          "deals": 8
-        },
-        "lost_garimpo_incomplete_identity": {
-          "count": 11,
-          "unresolved": 0,
-          "deals": 11
-        },
-        "gd_outcome_read_unconfirmed": {
-          "count": 9,
-          "unresolved": 9,
-          "deals": 9
-        },
-        "email_nao_enviado": {
-          "count": 9,
-          "unresolved": 5,
-          "deals": 9
-        },
-        "lost_nonbr_junk": {
-          "count": 8,
-          "unresolved": 0,
-          "deals": 8
-        },
-        "finalizacao_319_falhou": {
-          "count": 7,
-          "unresolved": 7,
-          "deals": 7
-        },
-        "pescaria_travada": {
-          "count": 7,
-          "unresolved": 5,
-          "deals": 7
-        },
-        "invalid_domain_domain_empty": {
-          "count": 4,
-          "unresolved": 4,
-          "deals": 4
-        },
-        "cs_cache_revalidation_result_unconfirmed": {
-          "count": 3,
-          "unresolved": 3,
-          "deals": 3
-        },
-        "cs_enrichment_recovery_exhausted": {
-          "count": 3,
-          "unresolved": 3,
-          "deals": 3
-        },
-        "lost_branddi_client": {
-          "count": 2,
-          "unresolved": 0,
-          "deals": 2
-        },
-        "bbp_retry_window_limited": {
-          "count": 2,
-          "unresolved": 2,
-          "deals": 2
-        },
-        "bb_monitoring_evidence_review": {
-          "count": 2,
-          "unresolved": 0,
-          "deals": 2
-        },
-        "is_branddi_client": {
-          "count": 1,
-          "unresolved": 1,
-          "deals": 1
-        },
-        "pescaria_is_branddi_client": {
-          "count": 1,
-          "unresolved": 0,
-          "deals": 1
-        },
-        "gd_cleanup_unconfirmed": {
-          "count": 1,
-          "unresolved": 1,
-          "deals": 1
-        },
-        "enrique_fetch_error": {
-          "count": 1,
-          "unresolved": 0,
-          "deals": 1
-        },
-        "cs_fetch_failed": {
-          "count": 1,
-          "unresolved": 0,
-          "deals": 1
-        },
-        "garimpo_technical_retry_exhausted": {
-          "count": 1,
-          "unresolved": 0,
-          "deals": 1
-        }
-      }
-    },
     {
       "date": "2026-11-05",
       "types": {
@@ -14909,6 +14639,206 @@
           "count": 2,
           "unresolved": 1,
           "deals": 2
+        },
+        "lost_person_cpf": {
+          "count": 1,
+          "unresolved": 0,
+          "deals": 1
+        },
+        "gd_no_opportunity": {
+          "count": 1,
+          "unresolved": 1,
+          "deals": 1
+        },
+        "lost_garimpo_incomplete_geography": {
+          "count": 1,
+          "unresolved": 0,
+          "deals": 1
+        },
+        "invalid_domain_domain_placeholder": {
+          "count": 1,
+          "unresolved": 1,
+          "deals": 1
+        },
+        "bb4d_failed": {
+          "count": 1,
+          "unresolved": 0,
+          "deals": 1
+        },
+        "is_branddi_client": {
+          "count": 1,
+          "unresolved": 1,
+          "deals": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "types": {
+        "lost_weak_pure_brand": {
+          "count": 2518,
+          "unresolved": 0,
+          "deals": 2513
+        },
+        "cs_reviewed_cycle_pending": {
+          "count": 1357,
+          "unresolved": 1176,
+          "deals": 1357
+        },
+        "lost_no_coverage": {
+          "count": 978,
+          "unresolved": 0,
+          "deals": 973
+        },
+        "lost_cs_low": {
+          "count": 497,
+          "unresolved": 0,
+          "deals": 496
+        },
+        "lost_product_no_opportunity": {
+          "count": 326,
+          "unresolved": 0,
+          "deals": 326
+        },
+        "gd_waiting_api": {
+          "count": 223,
+          "unresolved": 208,
+          "deals": 223
+        },
+        "lost_garimpo_no_contacts": {
+          "count": 209,
+          "unresolved": 0,
+          "deals": 153
+        },
+        "garimpo_insufficient_data": {
+          "count": 151,
+          "unresolved": 41,
+          "deals": 134
+        },
+        "garimpo_technical_failure": {
+          "count": 96,
+          "unresolved": 29,
+          "deals": 80
+        },
+        "lost_low_volume": {
+          "count": 76,
+          "unresolved": 0,
+          "deals": 76
+        },
+        "lost_garimpo_no_valid_channels": {
+          "count": 46,
+          "unresolved": 0,
+          "deals": 31
+        },
+        "bbp_aguardando_monitoria": {
+          "count": 44,
+          "unresolved": 24,
+          "deals": 44
+        },
+        "lost_bbp_profile": {
+          "count": 32,
+          "unresolved": 0,
+          "deals": 32
+        },
+        "lost_outside_brazil": {
+          "count": 28,
+          "unresolved": 0,
+          "deals": 26
+        },
+        "outside_brazil": {
+          "count": 26,
+          "unresolved": 26,
+          "deals": 26
+        },
+        "bbp_seller_signal_error": {
+          "count": 16,
+          "unresolved": 6,
+          "deals": 16
+        },
+        "lost_invalid_data": {
+          "count": 15,
+          "unresolved": 0,
+          "deals": 15
+        },
+        "lost_garimpo_incomplete_identity": {
+          "count": 11,
+          "unresolved": 0,
+          "deals": 11
+        },
+        "lost_bet_segment": {
+          "count": 10,
+          "unresolved": 0,
+          "deals": 10
+        },
+        "lost_ps_low": {
+          "count": 10,
+          "unresolved": 0,
+          "deals": 10
+        },
+        "garimpo_no_search_possible": {
+          "count": 8,
+          "unresolved": 0,
+          "deals": 8
+        },
+        "lost_nonbr_junk": {
+          "count": 8,
+          "unresolved": 0,
+          "deals": 7
+        },
+        "cs_data_pending": {
+          "count": 8,
+          "unresolved": 8,
+          "deals": 8
+        },
+        "lost_garimpo_incomplete_source_unavailable": {
+          "count": 7,
+          "unresolved": 0,
+          "deals": 7
+        },
+        "garimpo_completion_unknown": {
+          "count": 6,
+          "unresolved": 3,
+          "deals": 6
+        },
+        "gd_outcome_context_unconfirmed": {
+          "count": 5,
+          "unresolved": 5,
+          "deals": 5
+        },
+        "lost_branddi_client": {
+          "count": 4,
+          "unresolved": 0,
+          "deals": 4
+        },
+        "garimpo_technical_failure_persistent": {
+          "count": 4,
+          "unresolved": 1,
+          "deals": 4
+        },
+        "gd_cleanup_unconfirmed": {
+          "count": 3,
+          "unresolved": 3,
+          "deals": 3
+        },
+        "email_nao_enviado": {
+          "count": 3,
+          "unresolved": 2,
+          "deals": 3
+        },
+        "pescaria_is_branddi_client": {
+          "count": 3,
+          "unresolved": 0,
+          "deals": 3
+        },
+        "garimpo_reuse_persona_pending": {
+          "count": 2,
+          "unresolved": 1,
+          "deals": 2
+        },
+        "gd_cleanup_manual_review": {
+          "count": 1,
+          "unresolved": 1,
+          "deals": 1
         },
         "lost_person_cpf": {
           "count": 1,
